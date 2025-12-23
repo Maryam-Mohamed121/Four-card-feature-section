@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --Red: #ea5353ff;
+  --Cyan: #45d3d3ff;
+  --Orange: #fcaf4aff;
+  --Blue: #549ef2ff;
+
+  --Grey500: #4c4e61ff;
+  --Grey400: #697077ff;
+  --White: #ffffffff;
+}
+body {
+  background-color: #ffffffea;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+.main-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.intro-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 48px;
+}
+.cards-container {
+  display: flex;
+  width: auto;
+  height: auto;
+  justify-content: center;
+  margin: 48px 0;
+}
+
+.header-title {
+  font-size: 32px;
+  color: var(--Grey400);
+  line-height: 1.5;
+  text-align: center;
+}
+.header-title span {
+  display: block;
+  font-weight: 600;
+  color: var(--Grey500);
+}
+.braif {
+  text-align: center;
+  color: var(--Grey400);
+  font-weight: 400;
+}
+.card-holder {
+  flex: 1;
+  /* background-color: var(--Red); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.card {
+  background-color: var(--White);
+  width: 90%;
+  height: 18em;
+  border-radius: 8px;
+  box-shadow: var(--Blue) 2px 8px 20px -15px;
+  display: flex;
+  flex-direction: column;
+}
+.card.cyan {
+  border-top: 5px solid var(--Cyan);
+}
+
+.card.red {
+  border-top: 5px solid var(--Red);
+}
+
+.card.orange {
+  border-top: 5px solid var(--Orange);
+}
+
+.card.blue {
+  border-top: 5px solid var(--Blue);
+}
+
+.attribution {
+  font-size: 16px;
+  text-align: center;
+}
+.attribution a {
+  color: var(--Cyan);
+}
+
+.card-title {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 18px;
+  gap: 10px;
+}
+.card-header {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--Grey500);
+}
+.card-info {
+  font-size: 16px;
+  color: var(--Grey400);
+  font-weight: 400;
+  line-height: 1.8;
+}
+.card-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 24px;
+}
+.card-img img {
+  width: 100px;
+  height: 100px;
+}
+
+@media (max-width: 789px) {
+  .main-container {
+    height: auto;
+  }
+  .cards-container {
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    gap: 15px;
+  }
+  .card-holder {
+    flex: none;
+    gap: 15px;
+  }
+  .card {
+    width: 300px;
+    height: 250px;
+  }
+}
